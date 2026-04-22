@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewpoint" content="width=device-width,initial-scale=1.0">
+<title>SWEDRU OKADA DELIVERY| professional Delivery service</title>
+<link rel="stylesheet" href="style.css">
+<!--Font Awesome for Icons-->
+<link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+<!--Navigation-->
+<nav class="navbar">
+    <div class="logo">SWEDRU<span> OKADA DELIVERY</span></div>
+    <ul class="nav-links"><li><a href="#home">Home</a></li>
+        <li><a href="#services">services</a></li>
+        <li><a href="#track"Track order></a></li>
+        <li><a href="#contact" class="btn-primary">Book Now</a></li>
+    </ul>
+    <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+    </div>
+</nav>
+
+<!--Hero Section-->
+<header id="Home" class="hero">
+    <div class="hero-content">
+        <h1>Fastest Okada Delivery in Agona swedru</h1>
+        
+
+            <div class="hero-btns">
+                <a href="#service" class="btn-primary">our service</a>
+
+            <a href="#track" class="btn-secondary">Track Package</a>
+            
+        </div>
+</div>
+<div class="hero-image">
+    <img src="delivery app photo.jpg" alt="Motorcycle Delivery">
+    
+</div>
+</header>
+<!--service section-->
+<section id="service" class="service">
+    <h2 class="section-title">Our Services</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <i class="fas fa-bolt"></i>
+            <h3>Express Delivery</h3> 
+            <p>urgent document or parcels delivered within 30 minutes across the city</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-hamburger"></i>
+                <h3>Food Delivery</h3>
+        <p>Hot mals solutions from your favorite restautants delivery straight to your door.</p>
+        </div>
+    
+        <div class="service-card">
+            <i class="fas fa-box-open"></i>
+            <h3>E-commerce Logistics</h3>
+            <p>Tailored solutions for online vendors to reach their customers faster.</p>
+        </div>
+    </div>
+</section>
+
+<!--Tracking section-->
+<section id="track" class="tracking">
+    <div class="track-container">
+        <h2>Track Your Delivery</h2>
+        <p>Enter your tracking ID to see real-time updates.</p>
+        <form id="track-form">
+            <input type="text" placeholder="Enter Tracking ID(e.g Moto123)" required>
+         <button type="submit"  class="btn-primary">Track Now</button> 
+        </form>
+        <div id="track-result" class="hidden">
+            <div class="status-box">
+                <p><strong>status:</strong><span id="status-text"
+                >In Transit</span></p>
+                <div class="progress-bar"><div class="progress"></div></div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Footer-->
+<footer id="content">
+    <div class="footer-content">
+        <div class="footer-info">
+            <h3>OKADA</h3>
+            <p>Connecting Agona Swedru city,one delivery at a time.</p>
+        </div>
+        <div class="footer-link">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+             <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    <p class="copyright">&copy; 2026 MotoDash Logistics.All right reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+<style>
+    :root{
+        --primary-color: #ffcc00;
+        --dark-color: #1a1a1a;
+        --light-color:#f4f4f4;
+        --white: #ffffff;
+}
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+  body{
+    line-height: 1.6;
+    background-color: var(--light-color);
+  }
+  /* NAVBAR*/
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+    background: var(--dark-color);
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  .logo span {
+    color: var(--primary-color);
+  }
+  .nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+  }
+  .nav-links li a{
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 1.5rem;
+    transition: 0,3s;
+
+  }
+    .nav-links li a:hover {
+       color: var(--primary-color);
+    }
+
+    /*BUTTONS*/
+    .btn-primary {
+        background: var(--primary-color);
+        color: var(--dark-color);
+        padding: 0.8rem 1.5rem;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+    }
+      .btn-secondary {
+        background: transparent;
+        color: var(--white);
+        border: 2px solid var(--white);
+        padding: 0.8rem 1.5rem;
+        border-radius: 5px;
+        text-decoration: none;
+        margin-left: 10px;
+      }
+         /*HERO SECTIO*/
+         .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5rem 10%;
+            background: var(--dark-color);
+            color: var(--white);
+            min-height: 80vh;
+         }
+         .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+         }
+         .hero-image img{
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+         }
+
+         /*SERVICE*/
+         .service{
+            padding: 5rem 10%;
+            text-align: center;
+         }
+         .service-title{
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+         }
+        .service-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
+        gap: 2rem;
+        }
+        .service-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .service-card:hover{
+            transform: translateY(-10px);
+        }
+        .service-card i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        /*TRACKING SECTION*/
+        .tracking{
+            background: #e9ecef;
+            padding: 5rem 10%;
+            text-align: center;
+        }
+        .track-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        #track-form input{
+            width: 70%;
+            padding: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 5px 0 0 5px;
+        }
+        .hidden {display: none;}
+        .status-box {
+            margin-top: 2rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: #eee;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+        progress {
+            width: 65%;
+            height: 100%;
+            background: var(--primary-color);
+            border-radius: 5px;
+        }
+
+        /*FOOTER*/
+        footer{
+            background: var(--dark-color);
+            color: var(--white);
+            padding: 3rem 10% 1rem;
+            text-align: center;
+        }
+        .footer-content{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links i{
+            font-size: 1.5rem;
+            margin-left: 1rem;
+            color: var(--primary-color);
+        }
+
+        .copyright{
+            border-top: 1px solid #333;
+            padding-top: 1rem;
+            font-size: 0.8rem;
+        }
+        /*Mobile Responsive*/
+        @media (max-width:768px){
+            .hero {flex-direction: column; text-align: center;}
+            .hero-content h1 {font-size: 2,5rem; }
+            .nav-links {display: none;}
+            #track-form input{width: 100%;border-radius: 5px;margin-bottom: 10px;}
+            #track-form button {width: 100%;border-radius: 5px; }
+        }
+
+</style>
+
